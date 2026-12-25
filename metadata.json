@@ -1,0 +1,6 @@
+{
+  "name": "قرص یوسف",
+  "description": "یادآور فارسی و راست‌به‌چپ مصرف دارو با امکان تنظیم روز و ساعت مصرف، انتخاب موزیک آلارم و تنظیم اندازه فونت مناسب سالمندان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

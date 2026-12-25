@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">قرص یوسف</string>
+    <string name="alarm_channel_name">هشدار مصرف دارو</string>
+    <string name="alarm_channel_description">اعلان تمام‌صفحه و صدای آلارم برای یادآوری زمان مصرف قرص‌ها</string>
+</resources>
